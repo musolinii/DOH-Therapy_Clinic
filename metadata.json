@@ -1,6 +1,6 @@
 {
-  "name": "Doors of Hope - Clinic Manager",
-  "description": "Therapy Clinic Management and Client Progress Monitoring System for Doors of Hope Kenya, tracking client registration, baseline assessments, session logs, attendance, and caregiver engagement.",
+  "name": "Therapy Management System",
+  "description": "An elegant, intuitive clinical platform for session tracking, scheduling, and secure pediatric/clinical note taking designed for single-clinician or practice workflows.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

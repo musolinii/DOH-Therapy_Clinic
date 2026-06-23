@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/92872682-fc51-4f53-b8c2-e3a641f1b067
+View your app in AI Studio: https://ai.studio/apps/55d6e743-12ec-4caa-8b37-50f44290f18e
 
 ## Run Locally
 
@@ -18,4 +18,3 @@ View your app in AI Studio: https://ai.studio/apps/92872682-fc51-4f53-b8c2-e3a64
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
-# DOH-Therapy_Clinic
