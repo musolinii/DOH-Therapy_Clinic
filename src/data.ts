@@ -32,8 +32,8 @@ const INITIAL_THERAPISTS: Therapist[] = [
   {
     id: 101,
     user_id: 1,
-    first_name: "Sarah",
-    last_name: "Jenkins",
+    first_name: "Doc",
+    last_name: "Mwangi",
     specialization: "Pediatric Neurology & Bobath Therapist",
     phone_number: "+254 711 000 111",
     created_at: "2026-01-10T10:00:00Z"
@@ -42,7 +42,7 @@ const INITIAL_THERAPISTS: Therapist[] = [
     id: 102,
     user_id: 2,
     first_name: "Marcus",
-    last_name: "Chen",
+    last_name: "Ogweno",
     specialization: "Occupational Therapy & Sensory Integration Specialist",
     phone_number: "+254 722 000 222",
     created_at: "2026-02-15T11:30:00Z"
@@ -51,7 +51,7 @@ const INITIAL_THERAPISTS: Therapist[] = [
     id: 103,
     user_id: 3,
     first_name: "Elena",
-    last_name: "Rostova",
+    last_name: "Sugoi",
     specialization: "Speech-Language Pathology & AAC",
     phone_number: "+254 733 000 333",
     created_at: "2026-03-01T08:45:00Z"
@@ -61,7 +61,7 @@ const INITIAL_THERAPISTS: Therapist[] = [
 const INITIAL_USERS: User[] = [
   {
     id: 1,
-    email: "sarah.jenkins@therapy.org",
+    email: "doc.mwangi@therapy.org",
     password_hash: "admin_p@ss_1",
     user_role: "therapist",
     created_at: "2026-01-10T10:00:00Z"
@@ -75,7 +75,7 @@ const INITIAL_USERS: User[] = [
   },
   {
     id: 3,
-    email: "elena.rostova@therapy.org",
+    email: "elena.sugoi@therapy.org",
     password_hash: "admin_p@ss_3",
     user_role: "therapist",
     created_at: "2026-03-01T08:45:00Z"
@@ -194,7 +194,7 @@ const INITIAL_ASSESSMENTS: PediatricInitialAssessment[] = [
     assessor_id: 101, // Dr. Sarah Jenkins
     facility_name: "Nairobi Integrative Pediatric Rehab Center",
     assessment_date: "2026-05-21",
-    
+
     // Medical/Social History
     prenatal_history: "Uneventful pregnancy. Scheduled visits attended. No history of maternal infection, exposure to toxins, or gestational diabetes.",
     perinatal_history: "Born at term (39 weeks) via emergency C-section due to fetal distress (prolonged labor). Birth weight: 3.1kg. APGAR scores: 5 at 1 min, 8 at 5 min. Had brief neonatal ICU stay for mild transient respiratory distress (24 hours).",
@@ -202,7 +202,7 @@ const INITIAL_ASSESSMENTS: PediatricInitialAssessment[] = [
     present_medical_history: "Diagnosed with Spastic Diplegia at age 2 by pediatric neurologist. Advised for regular Bobath developmental therapy and occupational therapy to manage spasticity.",
     family_social_history: "Living with both parents in Kilimani. Third-born child. Sibling milestones are completely normal. Primary care provided by mother Amina who takes deep active involvement in home program.",
     physical_examination: "Alert, hyperactive infant. Lower limb spasticity present bilaterally with positive babinski reflex. Upper limb muscle tone and ROM is within normal limits.",
-    
+
     // Developmental Milestones
     head_control: "Present (Achieved at 5 months - delayed)",
     rolling_over: "Present (Achieved at 8 months - delayed)",
@@ -211,7 +211,7 @@ const INITIAL_ASSESSMENTS: PediatricInitialAssessment[] = [
     standing_with_support: "Emerging (Stands locked at knees with ankle plantar flexion/tip-toeing)",
     standing_without_support: "Absent",
     walking_independently: "Absent",
-    
+
     // Reflexes, Motor, ROM
     prehensile_pattern: "Pincer grasp is present but immature in both hands. Exhibits good voluntary release. Bilateral hand symmetry intact.",
     eye_tracking_to_midline: "Present",
@@ -246,7 +246,7 @@ const INITIAL_ASSESSMENTS: PediatricInitialAssessment[] = [
     short_term_objective: "1. Client will achieve independent quadruped (hands and knees) posture for 10 seconds within 4 weeks.\n2. Gain passive ankle dorsiflexion to 5 degrees past neutral with manual therapy within 4 weeks.",
     long_term_objective: "1. Client will transition from floor sit to supported stand independently without pulling on toxic structures in 6 months.\n2. Master supported cruising along furniture edge safely with neutral heel strikes.",
     treatment_plan: "Recommend Bobath and neuromotor development sessions twice weekly. Target core strengthening, reciprocal leg crawls, active-assist pelvic balances, and gastrocnemius manual stretching. Caregiver home plan includes daily hip stretch patterns.",
-    
+
     // Signatures
     parent_signed_name: "Amina Juma",
     parent_designation: "Mother & Legal Guardian",
