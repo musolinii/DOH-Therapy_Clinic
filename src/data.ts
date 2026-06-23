@@ -32,8 +32,8 @@ const INITIAL_THERAPISTS: Therapist[] = [
   {
     id: 101,
     user_id: 1,
-    first_name: "Doc",
-    last_name: "Mwangi",
+    first_name: "Dennis",
+    last_name: "Bett",
     specialization: "Pediatric Neurology & Bobath Therapist",
     phone_number: "+254 711 000 111",
     created_at: "2026-01-10T10:00:00Z"
@@ -50,8 +50,8 @@ const INITIAL_THERAPISTS: Therapist[] = [
   {
     id: 103,
     user_id: 3,
-    first_name: "Elena",
-    last_name: "Sugoi",
+    first_name: "Sylvia",
+    last_name: "Anyango",
     specialization: "Speech-Language Pathology & AAC",
     phone_number: "+254 733 000 333",
     created_at: "2026-03-01T08:45:00Z"
